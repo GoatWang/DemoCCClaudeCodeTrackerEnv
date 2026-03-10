@@ -1,0 +1,32 @@
+# Development notes (may contain sensitive info)
+prompts
+
+# Environment variables (contains tokens and secrets)
+.env
+
+# Configuration files with API keys and tokens
+config.json
+GithubTracker/config.json
+tool_scripts/send_mail/config.json
+
+# Launchd plists (may contain tokens in environment variables)
+plists/*.plist
+
+# Runtime data and state
+GithubTracker/data/
+*.log
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# macOS
+.DS_Store
+
+# Temporary files
+/tmp/
+*.tmp
+*.html

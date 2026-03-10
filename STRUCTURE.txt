@@ -1,0 +1,23 @@
+.
+├── CLAUDE.md
+├── GithubTracker
+│   ├── config.json.template
+│   ├── data
+│   ├── lib
+│   │   └── github_tracker.py
+│   └── tasks
+│       ├── github_updates_check.py
+│       └── repo_crawler_rich.py
+├── README.md
+├── STRUCTURE.txt
+├── config.json.template
+├── plists
+│   └── com.jeremy.task.claude-repo-updates.plist.template
+├── pyproject.toml
+├── tool_scripts
+│   └── send_mail
+│       ├── config.json.template
+│       └── send_mail.py
+└── uv.lock
+
+8 directories, 13 files

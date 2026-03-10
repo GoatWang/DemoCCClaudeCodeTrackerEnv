@@ -1,0 +1,12 @@
+{
+  "github_token": "ghp_YOUR_GITHUB_TOKEN_HERE",
+  "repositories": [
+    {
+      "owner": "anthropics",
+      "repo": "claude-code",
+      "branch": "main",
+      "track_releases": true,
+      "track_commits": true
+    }
+  ]
+}

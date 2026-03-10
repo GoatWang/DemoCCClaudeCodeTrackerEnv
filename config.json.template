@@ -1,0 +1,9 @@
+{
+  "send_mail_script_path": "/path/to/your/project/tool_scripts/send_mail/send_mail.py",
+  "tasks": {
+    "github_updates_report": {
+      "email_subject": "Daily GitHub Updates Report",
+      "email_to": "your-email@example.com"
+    }
+  }
+}

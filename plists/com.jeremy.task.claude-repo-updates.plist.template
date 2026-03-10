@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.jeremy.task.claude-repo-updates</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/path/to/your/.local/bin/claude</string>
+        <string>-p</string>
+        <string>/repo_updates_scheduler</string>
+        <string>--allowedTools</string>
+        <string>Bash,Read,Write,Edit,Glob,Grep</string>
+    </array>
+
+    <key>WorkingDirectory</key>
+    <string>/path/to/your/Projects/CCClaudeCodeTrackerEnv</string>
+
+    <key>StartCalendarInterval</key>
+    <dict>
+        <key>Hour</key>
+        <integer>11</integer>
+        <key>Minute</key>
+        <integer>0</integer>
+    </dict>
+
+    <key>StandardOutPath</key>
+    <string>/tmp/jeremy-task-claude-repo-updates.log</string>
+
+    <key>StandardErrorPath</key>
+    <string>/tmp/jeremy-task-claude-repo-updates.error.log</string>
+
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>PATH</key>
+        <string>/path/to/your/.local/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+        <key>GITHUB_TOKEN</key>
+        <string>YOUR_GITHUB_TOKEN_HERE</string>
+    </dict>
+</dict>
+</plist>
